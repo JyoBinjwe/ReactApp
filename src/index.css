@@ -1,0 +1,30 @@
+#menu{
+  display: flex;
+  justify-content: space-between;
+  background-color: lightyellow;
+}
+.details{
+  display: flex;
+  width: 500px;
+  height: 200px;
+  border:2px solid black;
+}
+.btn{
+  display: flex;
+  align-items: start;
+  align-content: center;
+  flex-direction: column;
+  margin-top:70px;
+}
+#count{
+  background-color: black;
+  color:white;
+  padding: 10px 15px;
+  border-radius: 50px;
+  position: absolute;
+  top:0px;
+  right:0px;
+}
+p{
+  position: relative;
+}
